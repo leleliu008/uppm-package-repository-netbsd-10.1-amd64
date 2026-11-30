@@ -1,5 +1,5 @@
 summary: A collections of command-line utilities provided by libxml2
 webpage: https://gitlab.gnome.org/GNOME/libxml2
 version: 2.15.3 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.23/xmlutils-2.15.3-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 69e92852fd83cd2a0ba8fd45778e89613169c5ee594ce378bf8cdb6d0b233b31
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/xmlutils-2.15.3-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: de5d28561a6a9ad0200daf8adb20aa51ad32b130a87a4f5f411e4d2147eef649

@@ -1,5 +1,5 @@
 summary: A small man page generator
 webpage: https://sr.ht/~sircmpwn/scdoc/
 version: 1.11.4 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.23/scdoc-1.11.4-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: f5840413e1e328f86bb914573d8f27e210d966dfd3ac4b62282b2189498f0c84
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/scdoc-1.11.4-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: b2a1a98c369d7745614e050714fba3b7a09245b40f8b40af5bf64a6115d0afa3

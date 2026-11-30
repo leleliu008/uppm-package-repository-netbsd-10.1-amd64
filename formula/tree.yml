@@ -1,5 +1,5 @@
 summary: Display directories as trees (with optional color/HTML output)
 webpage: https://oldmanprogrammer.net/source.php?dir=projects/tree
 version: 2.2.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.23/tree-2.2.1-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 2ff6463ff7a896ff0a5c04a88337df265ecb1d697ce33ba8560b152e3923fabb
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/tree-2.2.1-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: 091ecde9510ca20c2e7992b39c3df9504fc80f3f40290054870604d22c640f61

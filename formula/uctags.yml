@@ -1,5 +1,5 @@
 summary: Maintained ctags implementation
 webpage: https://ctags.io/
-version: 2026.11.23 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.23/uctags-2026.11.23-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 70c28774cb01a45db3041ab2fc00cf09ade57d7fc2bd298848416f05cf89cd73
+version: 2026.11.30 
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/uctags-2026.11.30-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: c4993ad955cf8c55d131167381716916ea9a9a0a37f91de2ff001815ce426c1c

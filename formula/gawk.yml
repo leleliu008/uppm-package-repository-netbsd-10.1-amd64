@@ -1,5 +1,5 @@
 summary: GNU awk utility
 webpage: https://www.gnu.org/software/gawk
 version: 5.4.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.23/gawk-5.4.0-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 52dbe1ab98d026a42edfb07718e340997cd31c60120852938c4efbcbbc3b7f3d
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/gawk-5.4.0-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: 58be59a2f08cd67d95f2428510066ce9f557f1a6aeea548d14b62de25879efa7
