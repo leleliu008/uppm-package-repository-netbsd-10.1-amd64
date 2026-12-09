@@ -1,5 +1,5 @@
 summary: A lightweight and flexible command-line JSON processor
 webpage: https://jqlang.github.io/jq/
 version: 1.8.2 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/jq-1.8.2-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: cbccbf2326c9327e95fa6a5da93ee7c6349770926d0fc648ef4a55b2331c4bc4
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/jq-1.8.2-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: ee41c4f5a104c5080f347443dc70ae1c00e272192aadceb639f2413f3da46837

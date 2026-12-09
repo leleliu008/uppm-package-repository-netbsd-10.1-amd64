@@ -1,5 +1,5 @@
 summary: A real-time compression utility with high compression ratios
 webpage: https://facebook.github.io/zstd
 version: 1.5.7 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/zstd-1.5.7-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 946ac1442b72c05d6f902df24a0bf1c84581f593fb8b0b3bd2f24a854bc0ae50
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/zstd-1.5.7-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: ea81009b47209d4f4c2d2574ea2a013945b9830c6d6d2471287b4f7cdfa87c04

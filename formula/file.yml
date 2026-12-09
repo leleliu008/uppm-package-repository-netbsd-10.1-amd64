@@ -1,5 +1,5 @@
 summary: A command-line tool to determine file types
 webpage: https://www.darwinsys.com/file
 version: 5.48 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/file-5.48-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 21958b17be5056dd21a1415972c1cfa15978513777eeaa50f88147b47f836404
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/file-5.48-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: fdcd6526f60579c5ff2860b281f22160846841feee8b4b9776cd076da19c47ee

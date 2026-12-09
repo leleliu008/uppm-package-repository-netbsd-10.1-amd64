@@ -1,5 +1,5 @@
 summary: A command-line tool for extracting zip-compressed archives(.zip files)
 webpage: https://infozip.sourceforge.io/UnZip.html
 version: 6.0.32 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.11.30/unzip-6.0.32-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 5da2603942564bba8945aa0856f9c8d44fe54dae33784e00331079ee550fd010
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/unzip-6.0.32-netbsd-10.1-amd64.release.tar.xz 
+bin-sha: 0d6f37b119f822add80f0022c0291fb9c4c80bb2808275ef4af49f0c645d2bd2
