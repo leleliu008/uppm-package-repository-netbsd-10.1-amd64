@@ -1,5 +1,5 @@
 summary: Reimplementation of pkg-config
-webpage: http://pkgconf.org
-version: 2.5.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/pkgconf-2.5.1-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: dec2499f6dca36956a4b7ba68332e40edc2b614890732caee2870eb1c6420621
+webpage: https://github.com/pkgconf/pkgconf
+version: 3.0.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.20/pkgconf-3.0.11-netbsd-10.1-amd64.release.tar.xz
+bin-sha: 3affdd02dad4dd3c8906beceb39ea2f5e8fa4c2865a6eff5f9d7db84aedcb1a3

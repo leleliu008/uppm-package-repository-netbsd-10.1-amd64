@@ -1,5 +1,5 @@
 summary: Compression and file packaging/archive utility
 webpage: https://infozip.sourceforge.io/Zip.html
-version: 3.0.13 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/zip-3.0.13-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 6b2d4a6dbe33411d300cccd9aa0c732633f1e224ccc517288be76a2891059f2e
+version: 3.0.13
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.20/zip-3.0.13-netbsd-10.1-amd64.release.tar.xz
+bin-sha: 6b870456855d2f96cdaa0dbd53b3d22e88c3a0a220af3e4a1baa8a5b6ae1abad

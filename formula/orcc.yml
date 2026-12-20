@@ -1,5 +1,5 @@
 summary: OIL(Optimized Inner Loops) Runtime Compiler
 webpage: https://gstreamer.freedesktop.org/projects/orc.html
-version: 0.4.41 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/orcc-0.4.41-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: d1b0b1ad88cfb2809c627d1cea2671d935044cc570a123a87f47f40698df050f
+version: 0.4.41
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.20/orcc-0.4.41-netbsd-10.1-amd64.release.tar.xz
+bin-sha: fe27357e923b864426ee49c9bee208715a9e3d0cc46fa02ae446ce5d845acabe

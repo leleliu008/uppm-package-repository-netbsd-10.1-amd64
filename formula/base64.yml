@@ -1,5 +1,5 @@
 summary: base64 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.12.07 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/base64-2026.12.07-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 204a422f9b7f608d663d2d0b5fd94371f635c96f57567c00d2962b10a7855f8e
+version: 2026.12.19
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.20/base64-2026.12.19-netbsd-10.1-amd64.release.tar.xz
+bin-sha: eef32aa89d70e4e234899fedfe96ddd1920f499b45b5fdb3be759982d592c941

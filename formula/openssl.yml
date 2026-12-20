@@ -1,5 +1,5 @@
 summary: Cryptography and SSL/TLS Toolkit
 webpage: https://openssl-library.org/
-version: 3.6.2 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/openssl-3.6.2-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 3444ded61ab9672457253f15d6b6f4ce2a904092499cbcbb62150ac7f77a3b3d
+version: 3.6.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.20/openssl-3.6.2-netbsd-10.1-amd64.release.tar.xz
+bin-sha: 388f1e888794dfca52d4b58399149fe851e2a761c4e9cf5eb4e391beda0d367a

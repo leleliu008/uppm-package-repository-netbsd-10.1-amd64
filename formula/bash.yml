@@ -1,5 +1,5 @@
 summary: Bourne-Again SHell, a UNIX command interpreter
 webpage: https://www.gnu.org/software/bash
-version: 5.3.9 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.09/bash-5.3.9-netbsd-10.1-amd64.release.tar.xz 
-bin-sha: 156504b5f74ddc05f7cae57a3504a01f1e63b90a9e4199cbf22cb36ad9b78b95
+version: 5.3.9
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-10.1-amd64/releases/download/2026.12.20/bash-5.3.9-netbsd-10.1-amd64.release.tar.xz
+bin-sha: bc28ebda5a3fac32cddbd0b43285363d52a48e49c61c5b07720c68a628747346
